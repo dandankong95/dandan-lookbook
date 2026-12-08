@@ -167,7 +167,8 @@ CSS = r"""
 *{box-sizing:border-box}
 html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
 body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);
-  font-size:16px;line-height:1.65;-webkit-font-smoothing:antialiased;letter-spacing:-.01em}
+  font-size:16px;line-height:1.65;-webkit-font-smoothing:antialiased;letter-spacing:-.01em;
+  word-break:keep-all;overflow-wrap:break-word}
 img{max-width:100%;display:block}
 a{color:inherit}
 ::selection{background:rgba(185,119,122,.22)}
@@ -200,21 +201,22 @@ a{color:inherit}
 .hero h1{font-family:var(--serif);font-weight:700;font-size:clamp(33px,4.5vw,54px);
   line-height:1.24;letter-spacing:-.025em;margin:16px 0 0}
 .hero h1 em{font-style:normal;position:relative;white-space:nowrap;
-  background:linear-gradient(to top,rgba(244,227,225,.95) 34%,transparent 34%)}
+  background:linear-gradient(to top,rgba(244,227,225,.85) 30%,transparent 30%)}
 .hero .lead{margin:20px 0 0;color:var(--ink-2);font-size:15.5px;line-height:1.85;max-width:46ch}
 .hero .actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:28px}
 .hero .chips{display:flex;flex-wrap:wrap;gap:7px;margin-top:26px;padding-top:22px;border-top:1px solid var(--line)}
 .hero .chips span{font-size:12px;color:var(--ink-3);border:1px solid var(--line);border-radius:999px;padding:5px 11px}
 
 .collage{position:relative;aspect-ratio:1/1.03;max-width:520px;justify-self:end;width:100%}
-.collage figure{position:absolute;margin:0;border-radius:16px;overflow:hidden;background:var(--paper-1);
+.collage figure{position:absolute;margin:0;border-radius:16px;overflow:hidden;background:#f6f6f6;
   box-shadow:0 24px 50px -34px rgba(58,44,36,.75),0 2px 0 rgba(255,255,255,.7) inset;
   border:1px solid rgba(255,255,255,.65)}
 .collage img{width:100%;height:100%;object-fit:cover}
 .collage .c1{width:60%;left:0;top:2%;aspect-ratio:4/5;transform:rotate(-2.2deg)}
+.collage .c1 figcaption{top:9px;bottom:auto}
 .collage .c2{width:45%;right:0;top:23%;aspect-ratio:1/1;transform:rotate(2.6deg)}
 .collage .c3{width:41%;left:14%;bottom:0;aspect-ratio:1/1;transform:rotate(-1.4deg)}
-.collage figcaption{position:absolute;left:10px;bottom:10px;right:10px;font-size:10.5px;line-height:1.4;
+.collage figcaption{position:absolute;left:9px;bottom:9px;right:9px;font-size:10.5px;line-height:1.4;
   color:var(--ink-2);background:rgba(255,253,249,.88);border-radius:8px;padding:5px 8px;
   -webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px)}
 
@@ -250,8 +252,8 @@ a{color:inherit}
   margin-top:26px;list-style:none;padding:0}
 .card.hide{display:none}
 .card a{text-decoration:none;display:block}
-.thumb{position:relative;aspect-ratio:1/1;border-radius:14px;overflow:hidden;background:var(--paper-1);
-  border:1px solid var(--line)}
+.thumb{position:relative;aspect-ratio:1/1;border-radius:14px;overflow:hidden;background:#f6f6f6;
+  border:1px solid #ece5dc}
 .thumb img{width:100%;height:100%;object-fit:cover;transition:transform .7s cubic-bezier(.2,.7,.2,1)}
 .card a:hover .thumb img{transform:scale(1.045)}
 .badge{position:absolute;top:10px;left:10px;z-index:2;font-size:10.5px;letter-spacing:.02em;
@@ -294,7 +296,7 @@ a{color:inherit}
 .insta{position:relative;overflow:hidden;background:var(--ink);color:#f7f0e7;border-radius:24px;
   padding:52px 52px 48px;display:grid;grid-template-columns:1.25fr .75fr;gap:36px;align-items:center}
 .insta:after{content:"";position:absolute;right:-70px;top:-90px;width:320px;height:320px;border-radius:50%;
-  background:radial-gradient(circle at 30% 30%,rgba(185,119,122,.55),rgba(185,119,122,0) 68%)}
+  background:radial-gradient(circle at 30% 30%,rgba(213,163,150,.34),rgba(213,163,150,0) 70%)}
 .insta .kicker{color:#d9b98f}
 .insta h2{font-family:var(--serif);font-size:clamp(24px,3.2vw,34px);margin:12px 0 0;line-height:1.35}
 .insta .bio{margin:16px 0 0;color:#ddd0c4;font-size:14px;line-height:1.85;max-width:44ch}
@@ -437,7 +439,7 @@ def main():
       <div class="collage" aria-hidden="true">
         <figure class="c1"><img src="{c1['img']}" width="600" height="600" alt="" fetchpriority="high">
           <figcaption>똥머리모찌 비니 패션 후드티</figcaption></figure>
-        <figure class="c2"><img src="{c2['img']}" width="600" height="600" alt=""><figcaption>똥머리모찌 머그컵</figcaption></figure>
+        <figure class="c2"><img src="{c2['img']}" width="600" height="600" alt=""></figure>
         <figure class="c3"><img src="{c3['img']}" width="432" height="432" alt=""><figcaption>2027 럭키 폰케이스</figcaption></figure>
       </div>
     </div>
