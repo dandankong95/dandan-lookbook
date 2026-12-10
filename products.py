@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """LUNEMOA 루네모아 마플샵 굿즈 목록
-2026-12-08 16:00 마플샵 실제 페이지(https://marpple.shop/kr/dandankong_shop/products?cate_root_id=1)에서
+2026-12-08 16:00 마플샵 실제 페이지(https://marpple.shop/kr/lunemoa/products?cate_root_id=1)에서
 상품명·가격·상품ID·이미지를 직접 읽어 정리한 값. 가격 단위: 원.
 cat  = 마플샵 카테고리(의류/패션잡화/스마트폰/리빙)
 mochi= 캐릭터 라인(똥머리모찌·보리랑치즈·눈꼬치)
@@ -9,7 +9,7 @@ tip  = 코디 제안 한 줄(단단룩 스타일 제안, 상품 스펙 아님)
 """
 
 SHOP = "https://marpple.shop"
-STORE = "dandankong_shop"
+STORE = "lunemoa"
 
 PRODUCTS = [
     dict(id="26127741", name="눈꼬치 차콜 미니 포인트 후드티", price=35900, cat="의류", mochi=True, look=True,
