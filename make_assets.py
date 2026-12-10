@@ -45,7 +45,7 @@ def make_og(path="og.png"):
     d.text((80, 240), "꾸안꾸로 입는 겨울", font=f_h, fill=INK)
     d.line([(84, 344), (188, 344)], fill=ROSE, width=3)
     d.text((80, 376), "똥머리모찌 · 보리랑치즈 · 눈꼬치 굿즈 28종", font=f_sub, fill=INK2)
-    d.text((80, 418), "단단콩의취향공방 × @atelier.dalbit", font=f_sub, fill=INK2)
+    d.text((80, 418), "LUNEMOA 루네모아 × @atelier.dalbit", font=f_sub, fill=INK2)
     d.text((80, 516), "dandankong95.github.io/dandan-lookbook", font=f_small, fill=INK3)
 
     # collage right

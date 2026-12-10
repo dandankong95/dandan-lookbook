@@ -12,9 +12,9 @@ IG_URL = f"https://www.instagram.com/{IG_HANDLE}/"
 SITE = "https://dandankong95.github.io/dandan-lookbook/"
 TITLE = "단단룩 룩북 쇼룸 · 모찌 굿즈 & 겨울 데일리룩 | 단단콩"
 DESC = ("똥머리모찌·보리랑치즈·눈꼬치 굿즈 28종과 단단룩(@atelier.dalbit) 겨울 꾸안꾸 코디 룩북. "
-        "마플샵 '단단콩의취향공방'에서 바로 구매하세요.")
+        "마플샵 'LUNEMOA 루네모아'에서 바로 구매하세요.")
 
-MARQUEE = ["DANDAN LOOK", "단단콩의취향공방", "여리여리 꾸안꾸", "겨울 데일리룩",
+MARQUEE = ["DANDAN LOOK", "LUNEMOA 루네모아", "여리여리 꾸안꾸", "겨울 데일리룩",
            "똥머리모찌", "보리랑치즈", "눈꼬치", "WINTER 2026"]
 
 LOOKS = [
@@ -59,7 +59,7 @@ FOOT_LINKS = [
          url="https://dandankong95.github.io/dandan-pick/", icon="🛍"),
     dict(name="달빛콩 타로", desc="오늘의 운세 카드 뽑기",
          url="https://dandankong95.github.io/dandan-tarot/", icon="🔮"),
-    dict(name="단단콩의취향공방", desc="마플샵 굿즈 28종",
+    dict(name="LUNEMOA 루네모아", desc="마플샵 굿즈 28종",
          url=f"{SHOP}/kr/{STORE}", icon="🎀"),
     dict(name=f"@{IG_HANDLE}", desc="단단룩 겨울 꾸안꾸 코디",
          url=IG_URL, icon="🌙"),
@@ -97,7 +97,7 @@ def card(p):
           <div class="thumb">
             {badge(p)}
             <img src="{p['img']}" width="{w}" height="{h}" loading="lazy" decoding="async"
-                 alt="{esc(p['name'])} — 단단콩의취향공방 굿즈">
+                 alt="{esc(p['name'])} — LUNEMOA 루네모아 굿즈">
           </div>
           <p class="cat">{p['cat']}</p>
           <h3 class="name">{esc(p['name'])}</h3>
@@ -148,7 +148,7 @@ def itemlist_jsonld():
             },
         })
     data = {"@context": "https://schema.org", "@type": "ItemList",
-            "name": "단단콩의취향공방 굿즈 28종", "itemListElement": items}
+            "name": "LUNEMOA 루네모아 굿즈 28종", "itemListElement": items}
     return json.dumps(data, ensure_ascii=False, separators=(",", ":"))
 
 
@@ -427,7 +427,7 @@ def main():
         <p class="kicker">2026 WINTER · LOOKBOOK &amp; GOODS</p>
         <h1>여리여리하게,<br><em>꾸안꾸</em>로 입는 겨울</h1>
         <p class="lead">겨울 데일리룩에 하나씩 얹기 좋은 것만 모았어요. 옷과 가방, 그리고 매일 드는 컵과 폰케이스까지.
-          결제와 배송은 마플샵 ‘단단콩의취향공방’에서 이뤄져요.</p>
+          결제와 배송은 마플샵 ‘LUNEMOA 루네모아’에서 이뤄져요.</p>
         <div class="actions">
           <a class="btn" href="#goods">굿즈 {n_all}종 보기</a>
           <a class="btn ghost" href="#lookbook">겨울 룩북 4편</a>
@@ -515,7 +515,7 @@ def main():
     <p class="small"><strong>안내</strong> · 이 페이지는 단단콩이 직접 만든 굿즈와 코디를 소개하는 공간이에요.
       상품 결제·배송·교환·환불은 모두 마플샵에서 처리되고, 가격과 재고는 마플샵 기준으로 바뀔 수 있어요.
       코디 문장은 단단룩 인스타그램에 올린 캡션에서 가져왔고, 코디 팁은 스타일 제안이에요.</p>
-    <p class="small">© 2026 단단룩 · DANDAN LOOK · 상품 이미지 ⓒ 단단콩의취향공방</p>
+    <p class="small">© 2026 단단룩 · DANDAN LOOK · 상품 이미지 ⓒ LUNEMOA 루네모아</p>
   </div>
 </footer>
 <script>{JS}</script>

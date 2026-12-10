@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-"""단단콩의취향공방 마플샵 굿즈 목록
+"""LUNEMOA 루네모아 마플샵 굿즈 목록
 2026-12-08 16:00 마플샵 실제 페이지(https://marpple.shop/kr/dandankong_shop/products?cate_root_id=1)에서
 상품명·가격·상품ID·이미지를 직접 읽어 정리한 값. 가격 단위: 원.
 cat  = 마플샵 카테고리(의류/패션잡화/스마트폰/리빙)
